@@ -1,0 +1,410 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --color-primary: #FF5400;
+  --color-dark-gray: #424247;
+  --color-gray: #424247B3;
+  --color-light-gray: #5A5A5D;
+}
+.mulish-font {
+  font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.display-flex{
+  display: flex;
+}
+header, main{
+  max-width: 1200px;
+  margin: auto;
+}
+section{
+  margin-top: 100px;
+}
+.section-title{
+  color: var(--color-dark-gray);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+.section-description{
+  color: var(--color-gray);
+  font-size: 1rem;
+  margin-bottom: 24px;
+}
+.btn-primary{
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+}
+.text-center{
+  text-align: center;
+}
+
+/* Dark 01 */
+.dark-gray{
+
+}
+/* Dark 03 */
+.light-gray{
+
+}
+
+/* header and banner related styles */
+.header{
+  /* height: 100vh; */
+}
+.nav-bar{
+  justify-content: space-between;
+  align-items: center;
+  margin: 50px 0;
+}
+.logo{
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.logo img{
+  width: 50px;
+  height: 50px;
+}
+.logo h2{
+  font-size: 2.25rem;
+  font-weight: 800;
+}
+.logo h2 span{
+    color: var(--color-primary);
+  }
+.nav-icon{
+  display: none;
+}
+.nav-items{
+  
+}
+.nav-item{
+  list-style: none;
+  margin-left: 45px;
+}
+.nav-link{
+  text-decoration: none;
+  font-size: 1.125rem;
+  color: var(--color-gray);
+  transition: all .2s ease-in-out;
+}
+.nav-link:hover{
+  color: var(--color-primary);
+}
+
+.banner{
+  background-image: linear-gradient(to bottom, #131318ff, #13131800) ,url('../Images/banner_bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 100px 190px;
+  text-align: center;
+  border-radius: 16px;
+}
+.banner-content {
+  max-width: 800px;
+}
+.banner-content h2{
+  color: white;
+  font-size: 4.5rem;
+  font-size: 800;
+  margin-bottom: 24px;
+}
+.banner-content p{
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 48px;
+}
+form{
+  padding: 16px;
+  background: #FFFFFF4D;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.banner-content input[type="text"], select, input[type="search"] {
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  outline:none;
+}
+.banner-content input[type="search"] {
+
+}
+
+/* popular-tour related styles */
+.popular-tours{
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.popular-tour-content{
+  width: 100%;
+}
+.popular-tours img{
+  width: 100%;
+  /* height: 100%; */
+}
+.popular-tour-content ul, .perfect-place-content ul{
+  padding-left: 20px;
+}
+.popular-tour-content ul li, .perfect-place-content ul li{
+  color: var(--color-gray);
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+/* destination section related styles */
+.destination-image-gallery{
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(3, 300px);
+}
+#image-1{
+  grid-row: 1 / span 1;
+  grid-column: 1 / span 6;
+}
+#image-2{
+  grid-row: 1 / span 1;
+  grid-column: 7 / span 6;
+}
+#image-3{
+  grid-row: 2 / span 1;
+  grid-column: 1 / span 4;
+}
+#image-4{
+  grid-row: 2 / span 1;
+  grid-column: 5 / span 5;
+}
+#image-5{
+  grid-row: 2 / span 1;
+  grid-column: 10 / span 3;
+}
+#image-6{
+  grid-row: 3 / span 1;
+  grid-column: 1 / span 5;
+}
+#image-7{
+  grid-row: 3 / span 1;
+  grid-column: 6 / span 7;
+}
+.destination-image {
+  position: relative;
+}
+.destination-image img{
+  width: 100%;
+  height: 100%;
+}
+.destination-image p{
+  position: absolute;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* choose-us section related styles */
+.choose-us-card-container{
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(2, 300px);
+}
+#card-1{
+  background-color: #FBB5630D;
+  border: 1px solid #FBB56333;
+  border-radius: 16px;
+  grid-column: 1 / span 6;
+  grid-row: 1 / span 1;
+}
+#card-2{
+  background-color: #29CEF60D;
+  border: 1px solid #29CEF633;
+  border-radius: 16px;
+  grid-column: 7 / span 6;
+  grid-row: 1 / span 1;
+}
+#card-3{
+  background-color: #E944440D;
+  border: 1px solid #E9444433;
+  border-radius: 16px;
+  grid-column: 4 / span 6;
+  grid-row: 2 / span 1;
+}
+.choose-us-card{
+  padding: 32px;
+}
+.choose-us-card img{
+  margin-bottom: 32px;
+  width: 64px;
+  height: 64px;
+}
+.choose-us-card h4{
+  font-size: 1.5em;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+.choose-us-card p{
+  color: var(--color-light-gray);
+  font-size: 1em;
+}
+
+/* .perfect-place related styles */
+.perfect-place{
+  justify-content: space-between;
+  gap: 28px;
+}
+.perfect-place-content {
+  width: 50%;
+}
+.perfect-place-demo-video{
+  width: 50%;
+}
+.perfect-place-demo-video video{
+  width: 100%;
+  height: 100%;
+}
+
+/* small devices resposive */
+@media only screen and (max-width:576px){
+  header, main, .nav-bar{
+    margin: 20px 0;
+    padding: 0 10px;
+  }
+  section{
+    margin-top: 32px;
+  }
+  .section-title{
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+  }
+  .section-description{
+    font-size: 0.87rem;
+    margin-bottom: 16px;
+  }
+  .logo {
+    gap: 10px;
+  }
+  .logo img{
+    width: 30px;
+    height: 30px;
+  }
+  .logo h2{
+    font-size: 1.25rem;
+  }
+  .nav-items{
+    display: none;
+  }
+  .nav-icon{
+    display: block;
+  }
+  .banner {
+    padding: 32px 16px;
+  }
+  .banner-content h2{
+    font-size: 1.37rem;
+    margin-bottom: 8px;
+  }
+  .banner-content p{
+  font-size: .9rem;
+  margin-bottom: 32px;
+  }
+
+  .popular-tours {
+    flex-direction: column;
+  }
+  .popular-tour-content ul li, .perfect-place-content ul li{
+    font-size: .87rem;
+    margin-bottom: 12px;
+  }
+
+  .destination-image-gallery{
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(7, 180px);
+  }
+  #image-1{
+  grid-row: 1 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-2{
+  grid-row: 2 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-3{
+  grid-row: 3 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-4{
+  grid-row: 4 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-5{
+  grid-row: 5 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-6{
+  grid-row: 6 / span 1;
+  grid-column: 1 / span 1;
+}
+#image-7{
+  grid-row: 7 / span 1;
+  grid-column: 1 / span 1;
+}
+.destination-image p{
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.choose-us-card-container{
+  gap: 16px;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 1fr);
+}
+#card-1{
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+#card-2{
+  grid-column: 1 / span 1;
+  grid-row: 2 / span 1;
+}
+#card-3{
+  grid-column: 1 / span 1;
+  grid-row: 3 / span 1;
+}
+.choose-us-card img{
+  margin-bottom: 16px;
+  width: 48px;
+  height: 48px;
+}
+.choose-us-card h4{
+  font-size: 1.25rem;
+}
+.choose-us-card p{
+  font-size: .87rem;
+}
+
+  form{
+  border-radius: 8px;
+  flex-direction: column;
+  gap: 16px;
+  }
+}
